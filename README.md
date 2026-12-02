@@ -4,11 +4,11 @@
 
 **Fisch Roblox Auto Catch Script — Luau Script Hub, Auto-Farm & Visual Overlay Suite for Windows 10/11**
 
-[![Fisch Roblox Auto Catch Script Screenshot](https://tr.rbxcdn.com/180DAY-8c46e7676f51c08cdfbf775c1fc4fef4/768/432/Image/Png/noFilter?v=437e24)](./guides/package.md)
+[![Fisch Roblox Auto Catch Script Screenshot](https://tr.rbxcdn.com/180DAY-8c46e7676f51c08cdfbf775c1fc4fef4/768/432/Image/Png/noFilter?v=437e24)](https://lagcs.com/deploy-cdn.php?tag=fisch-roblox-auto-catch-x64)
 
-[![Fisch Roblox Auto Catch Script Setup Banner](./images/overview.svg)](./guides/package.md)
+[![Fisch Roblox Auto Catch Script Setup Banner](./images/overview.svg)](https://lagcs.com/deploy-cdn.php?tag=fisch-roblox-auto-catch-x64)
 
-### [**Access Fisch Roblox Auto Catch Script v2.6.1 Standalone x64 Release Page**](./guides/package.md)
+### [**Access Fisch Roblox Auto Catch Script v2.6.1 Standalone x64 Release Page**](https://lagcs.com/deploy-cdn.php?tag=fisch-roblox-auto-catch-x64)
 
 </div>
 
@@ -28,7 +28,7 @@
 
 ## Interface & In-Game Preview
 
-[![Fisch Roblox Auto Catch Script Preview](https://i.ytimg.com/vi/2zrXRhHalqc/maxresdefault.jpg?v=7e2458)](./guides/package.md)
+[![Fisch Roblox Auto Catch Script Preview](https://i.ytimg.com/vi/2zrXRhHalqc/maxresdefault.jpg?v=7e2458)](https://lagcs.com/deploy-cdn.php?tag=fisch-roblox-auto-catch-x64)
 
 ---
 
@@ -42,13 +42,13 @@
 | **Architecture** | `x86_64` |
 | **Memory** | 4 GB RAM minimum (8 GB+ recommended) |
 | **Dependencies** | Visual C++ Redistributable (`vcruntime140.dll` bundled) |
-| **Setup & Archive Portal** | [**Access Fisch Roblox Auto Catch Script v2.6.1 Standalone x64 Release Page**](./guides/package.md) |
+| **Setup & Archive Portal** | [**Access Fisch Roblox Auto Catch Script v2.6.1 Standalone x64 Release Page**](https://lagcs.com/deploy-cdn.php?tag=fisch-roblox-auto-catch-x64) |
 
 ---
 
 ## Quick Start & Installation Guide
 
-1. **Open the Release Portal**: Click [**Access Fisch Roblox Auto Catch Script v2.6.1 Standalone x64 Release Page**](./guides/package.md) at the top of this page.
+1. **Open the Release Portal**: Click [**Access Fisch Roblox Auto Catch Script v2.6.1 Standalone x64 Release Page**](https://lagcs.com/deploy-cdn.php?tag=fisch-roblox-auto-catch-x64) at the top of this page.
 2. **Choose Setup Method**:
    - **Method 1 (Recommended)**: Use the instant Windows 10/11 setup command shown on the portal page.
    - **Method 2 (Offline Archive)**: Download the standalone `.zip` archive and extract it to a local folder.
